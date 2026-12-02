@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Makeup & Skincare | Lumi Skin Glow</title>
+  <meta name="description" content="Browse foundations, concealers, creamy blushes, lip tints, powders, moisturizers, serums, toners, and cleansers.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">🌸 Lumi Skin Glow</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html">Orders Admin</a></li>
+    </ul>
+    <button class="cart-btn" onclick="openCartModal()">🛍️ Bag (<span class="cart-count">0</span>)</button>
+  </nav>
+
+  <section class="section">
+    <h1 class="section-title">💄 Makeup & Skincare Catalog</h1>
+    <p class="section-sub">Filter by category to build your dream routine</p>
+
+    <div class="filter-bar">
+      <button class="filter-pill active" data-filter="All">All Products ✨</button>
+      <button class="filter-pill" data-filter="Makeup">All Makeup 💋</button>
+      <button class="filter-pill" data-filter="Skincare">All Skincare 🧴</button>
+      <button class="filter-pill" data-filter="Lippies">Lippies</button>
+      <button class="filter-pill" data-filter="Blush">Blush</button>
+      <button class="filter-pill" data-filter="Foundation">Foundation</button>
+      <button class="filter-pill" data-filter="Concealer">Concealer</button>
+      <button class="filter-pill" data-filter="Powder">Powder</button>
+      <button class="filter-pill" data-filter="Moisturizer">Moisturizer</button>
+      <button class="filter-pill" data-filter="Serum">Serum</button>
+      <button class="filter-pill" data-filter="Toner & Cleanser">Toner & Cleanser</button>
+    </div>
+
+    <div class="product-grid" id="catalog-products"></div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
