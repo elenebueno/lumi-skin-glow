@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumi Skin Glow | Cute Pink Makeup & Skincare Store Philippines</title>
+  <meta name="description" content="Shop Lumi Skin Glow for authentic makeup (foundation, concealer, blush, lippies, powder) and skincare (moisturizer, serum, toner, cleanser) with fast GCash payment.">
+  <meta name="keywords" content="Lumi Skin Glow, Philippine makeup store, skincare Philippines, lip tint, blush stick, rejuvenating set, GCash beauty shop">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <!-- Google SEO Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Lumi Skin Glow",
+    "description": "Online beauty and skincare boutique in the Philippines.",
+    "paymentAccepted": "GCash"
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">🌸 Lumi Skin Glow</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html">Orders Admin</a></li>
+    </ul>
+    <button class="cart-btn" onclick="openCartModal()">🛍️ Bag (<span class="cart-count">0</span>)</button>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <span class="hero-badge">✨ 100% Authentic Beauty & Glass Skin Essentials</span>
+      <h1>Unleash Your Sweetest Pink Glow 💖</h1>
+      <p>Discover curated makeup—velvet lippies, creamy blushes, flawless foundations—and gentle daily skincare essentials. Fast checkout via GCash!</p>
+      <a href="products.html" class="btn-primary">Shop the Glow Collection →</a>
+    </div>
+    <div class="hero-visual">
+      <img src="assets/focallure-gloss-tint.jpg" alt="Lumi Skin Glow Featured Lip Gloss">
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">🎀 Bestselling Cuties</h2>
+    <p class="section-sub">Customer-favorite makeup & skincare picks</p>
+    <div class="product-grid" id="featured-products"></div>
+  </section>
+
+  <section class="section" style="background: var(--pink-light);">
+    <h2 class="section-title">💌 Glow Babes Reviews</h2>
+    <p class="section-sub">Real feedback saved directly to our database</p>
+    <div class="product-grid" id="reviews-list" style="margin-bottom: 2.5rem;"></div>
+
+    <div class="cute-card" style="max-width: 550px; margin: 0 auto;">
+      <h3 style="color: var(--pink-dark); margin-bottom: 1rem;">Leave a Cute Review ✨</h3>
+      <form id="review-form">
+        <div class="form-group">
+          <input type="text" id="rev-name" class="form-control" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="rev-product" class="form-control" placeholder="Product Purchased" required>
+        </div>
+        <div class="form-group">
+          <select id="rev-rating" class="form-control">
+            <option value="5">★★★★★ (5/5 - Love it!)</option>
+            <option value="4">★★★★☆ (4/5 - Super cute!)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="rev-comment" class="form-control" rows="2" placeholder="Share your glow experience..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;">Post Review 💖</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3 style="color:var(--pink-dark);">🌸 Lumi Skin Glow</h3>
+        <p>Your daily dose of cute pink beauty and glass-skin confidence.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="products.html">All Products</a> • <a href="about.html">Our Story</a> • <a href="contact.html">Support</a></p>
+      </div>
+      <div>
+        <h4>Official GCash Merchant</h4>
+        <p>ADOLFO EMERSON CALIS DIONIO<br>09526374549</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Lumi Skin Glow. Powered by GitHub, Vercel & Google Apps Script.</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script>
+    document.getElementById("review-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      await LumiAPI.postAction({
+        action: "addReview",
+        name: document.getElementById("rev-name").value,
+        product: document.getElementById("rev-product").value,
+        rating: document.getElementById("rev-rating").value,
+        comment: document.getElementById("rev-comment").value
+      });
+      alert("Thank you for your review! 💕");
+      location.reload();
+    });
+  </script>
+</body>
+</html>
