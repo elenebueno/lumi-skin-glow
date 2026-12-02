@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order & Customer Service Dashboard | Lumi Skin Glow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; }
+    th, td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--pink-light); }
+    th { background: var(--pink-main); color: white; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">🌸 Lumi Skin Glow Admin</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Back to Store</a></li>
+    </ul>
+  </nav>
+
+  <section class="section">
+    <h1 class="section-title">📦 Order Management & GCash Verification</h1>
+    <p class="section-sub">wait <code></code>  <code></code></p>
+
+    <div style="overflow-x:auto; margin-bottom:3rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Items</th>
+            <th>GCash Payment</th>
+            <th>Fulfillment Status</th>
+          </tr>
+        </thead>
+        <tbody id="admin-orders-body">
+          <tr><td colspan="5">Loading orders ...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 style="color:var(--pink-dark); margin-bottom:1rem;">💬 Customer Service Inbox</h2>
+    <div id="admin-messages-list"></div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
