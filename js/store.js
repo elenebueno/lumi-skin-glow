@@ -37,7 +37,7 @@ function renderProducts(list, container) {
         <div class="product-footer">
           <span class="price">₱${Number(p.price).toFixed(2)}</span>
           <button class="btn-primary" style="padding: 0.5rem 1.1rem; font-size: 0.85rem;" onclick="addToCart('${p.id}')">
-            + Add to Bag
+            + Add to Cart
           </button>
         </div>
       </div>
@@ -94,7 +94,7 @@ function injectCartModal() {
     <div class="modal-overlay" id="cart-modal">
       <div class="modal-box">
         <button class="close-modal" onclick="closeCartModal()">✕</button>
-        <h2 style="color: var(--pink-dark); margin-bottom: 1rem;">🛍️ Your Glow Bag & GCash Checkout</h2>
+        <h2 style="color: var(--pink-dark); margin-bottom: 1rem;">🛍️ Your Glow Cart & GCash Checkout</h2>
         <div id="cart-items-list"></div>
         <div id="cart-total-box" style="font-weight:700; font-size:1.2rem; margin:1rem 0; color:var(--pink-dark);"></div>
         
@@ -144,7 +144,7 @@ function injectCartModal() {
     e.preventDefault();
     const btn = document.getElementById("submit-order-btn");
     btn.disabled = true;
-    btn.textContent = "Verifying Payment & Saving to Drive...";
+    btn.textContent = "Verifying Payment & Saving...";
 
     const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
     const payload = {
