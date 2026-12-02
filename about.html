@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Lumi Skin Glow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">🌸 Lumi Skin Glow</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html">Orders Admin</a></li>
+    </ul>
+    <button class="cart-btn" onclick="openCartModal()">🛍️ Bag (<span class="cart-count">0</span>)</button>
+  </nav>
+
+  <section class="section">
+    <div class="cute-card" style="max-width: 850px; margin: 0 auto; text-align: center;">
+      <span class="hero-badge">💖 Our Story</span>
+      <h1 class="section-title">Beauty Should Feel Sweet, Fun & Effortless</h1>
+      <p style="margin: 1.5rem 0; font-size: 1.05rem; color: var(--text-muted);">
+        Founded in the Philippines, <strong>Lumi Skin Glow</strong> was born from a simple dream: making dermatologist-loved skincare and viral, skin-friendly makeup accessible with instant, hassle-free GCash checkout. Whether you're building a 4-step glass-skin routine (cleanser, toner, serum, moisturizer) or picking out the cutest everyday blush and lip tint, we handpick products tested for tropical weather.
+      </p>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1.5rem; margin-top:2rem;">
+        <div style="background:var(--pink-bg); padding:1.5rem; border-radius:16px;">
+          <h3>🐰 Cruelty-Free</h3>
+          <p>100% authentic, ethically sourced beauty brands.</p>
+        </div>
+        <div style="background:var(--pink-bg); padding:1.5rem; border-radius:16px;">
+          <h3>💙 Fast GCash</h3>
+          <p>Automated reference verification for same-day dispatch.</p>
+        </div>
+        <div style="background:var(--pink-bg); padding:1.5rem; border-radius:16px;">
+          <h3>✨ AI Beauty Help</h3>
+          <p>24/7 shade and routine guidance via Lumi AI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
